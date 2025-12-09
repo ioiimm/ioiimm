@@ -2,7 +2,7 @@
 # About me:  I'm Data Engineer from Moscow! 
 - 🌱 I’m currently learning *Python*, *SQL* for Data Engineering
 - 👩🏻‍🎓 *Faculty of Fundamental and Computational Linguistics, HSE* and *Yandex Practicum* graduate
-- ⚡ I enjoyed studying languages, but what really interested me was how data is collected, stored, and turned into valuable insights
+- ⚡ I enjoyed studying languages, but I was more interested in how data is collected, stored, and turned into valuable insights
 - 💫 Сhose data engineering for its balance between analytics and development
 - 📫 How to reach me: https://t.me/ioiimm
 ## Languages and tools
